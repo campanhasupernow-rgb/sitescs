@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:41:25.344176+00:00",
+  "generated_at": "2026-12-08T23:17:31.388462+00:00",
   "rankings": [
     {
       "rank": 1,
@@ -5325,11 +5325,11 @@
   "news": [
     {
       "category": "OFFICIAL UPDATE",
-      "title": "Counter-Strike 2 Update",
-      "summary": "\\CobblestoneFixed a spot in princess tower where the bomb could be thrown out of reachFixed some bad wall bang locationsFixes for smoother player movement throughout the levelFixed some bad boosts and walkable ledgesFixed a location at B where grenades could fall through the worldFixed various gaps in the world\\Fixed third-person silent reload animations to play at correct speedVarious stability improvements",
-      "date": "2026-11-23",
+      "title": "Playoffs at the PGL Singapore Major",
+      "summary": "https://clan.fastly.steamstatic.com/images/3381077/337a1000a0f1527221309a0505207d3b464f07de.png The Playoffs of the PGL Major Singapore 2026 are upon us, and eight teams have advanced to Singapore Indoor Stadium to compete for a Major Championship. In Stage III, FURIA and FUT advanced with perfect records, finishing 3-0. G2 Esports, Vitality, and The One advanced at 3-1, and Ninjas in Pyjamas, Natus Vincere, and Team",
+      "date": "2026-12-08",
       "source": "Counter-Strike / Steam",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052"
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592272"
     },
     {
       "category": "RANKINGS",
@@ -5392,11 +5392,11 @@
   "news_pt": [
     {
       "category": "ATUALIZAÇÃO OFICIAL",
-      "title": "Valve publica atualização de CS2: Counter-Strike 2 Update",
+      "title": "Valve publica atualização de CS2: Playoffs at the PGL Singapore Major",
       "summary": "A Valve publicou uma nova comunicação oficial de Counter-Strike 2. O CS2 NOTÍCIAS aponta para a fonte original e mantém a cobertura de atualizações separada dos conteúdos de análise e dados.",
-      "date": "2026-11-23",
+      "date": "2026-12-08",
       "source": "Counter-Strike / Steam",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052"
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592272"
     },
     {
       "category": "RANKING",
@@ -16468,6 +16468,14 @@
   "official_news": [
     {
       "category": "OFFICIAL UPDATE",
+      "title": "Playoffs at the PGL Singapore Major",
+      "summary": "https://clan.fastly.steamstatic.com/images/3381077/337a1000a0f1527221309a0505207d3b464f07de.png The Playoffs of the PGL Major Singapore 2026 are upon us, and eight teams have advanced to Singapore Indoor Stadium to compete for a Major Championship. In Stage III, FURIA and FUT advanced with perfect records, finishing 3-0. G2 Esports, Vitality, and The One advanced at 3-1, and Ninjas in Pyjamas, Natus Vincere, and Team",
+      "date": "2026-12-08",
+      "source": "Counter-Strike / Steam",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592272"
+    },
+    {
+      "category": "OFFICIAL UPDATE",
       "title": "Counter-Strike 2 Update",
       "summary": "\\CobblestoneFixed a spot in princess tower where the bomb could be thrown out of reachFixed some bad wall bang locationsFixes for smoother player movement throughout the levelFixed some bad boosts and walkable ledgesFixed a location at B where grenades could fall through the worldFixed various gaps in the world\\Fixed third-person silent reload animations to play at correct speedVarious stability improvements",
       "date": "2026-11-23",
@@ -16521,15 +16529,7 @@
       "date": "2026-10-28",
       "source": "Counter-Strike / Steam",
       "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302232686"
-    },
-    {
-      "category": "OFFICIAL UPDATE",
-      "title": "Counter-Strike 2 Update",
-      "summary": "\\Added Instance.PrecacheReturns a CSPrecache objectAdded CSPrecache.IsServerLoadingAdded CSPrecache.IsServerLoadedAdded CSPrecache.IsClientLoadingAdded CSPrecache.IsClientLoadedAdded CSPrecache.IsLoadedForAllAdded CSPrecache.ReleaseAdded CSHostageAdded CSHostage.IsBeingPickedUpAdded CSHostage.IsBeingCarriedAdded CSHostage.IsRescuedAdded CSHostage.GetRescuerAdded CSHostage.GetPickUpStartTimeAdded CSHostage.GetPickUpFi",
-      "date": "2026-10-22",
-      "source": "Counter-Strike / Steam",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114034398"
     }
   ],
-  "content_hash": "a77f3c94a19d102b761929946e669b8f36f8a411bb10834c0d3a4e510f3e8b6b"
+  "content_hash": "c6ffa3af94d87e65770d4f523a5f27456f0d3599a7495f5abc1a00c6d113c08a"
 }
