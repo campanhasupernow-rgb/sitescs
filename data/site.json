@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:03:29.508090+00:00",
+  "generated_at": "2026-12-17T02:41:28.971367+00:00",
   "rankings": [
     {
       "rank": 1,
@@ -5325,11 +5325,11 @@
   "news": [
     {
       "category": "OFFICIAL UPDATE",
-      "title": "The PGL Singapore Major Grand Finals",
-      "summary": "{STEAM_CLAN_LOC_IMAGE}/3381077/fc872e428a2ea89432ed86e31b273e76dc645048.png Two teams remain and the Grand Finals of the PGL Singapore Major are set! FURIA have advanced to their second consecutive Major Grand Finals by defeating Team Spirit 2-1 in the Quarterfinals and The One 2-0 in the Semifinals. In the Semifinals, FURIA were dominant on Cache, winning 13:2, and booked their ticket to Championship Sunday by finis",
-      "date": "2026-12-12",
+      "title": "Counter-Strike 2 Update",
+      "summary": "\\Champions Autograph Stickers are now available for purchase in the Major Shop, congratulations to FURIA!All stickers in the Major Shop are now on sale.\\CacheFixed a pixel gap on ammo crates in Bombsite AMirage:Fixed a pixel gap and bullet penetration in Bombsite AInfernoAdjusted map visibility to prevent disappearing geometryAdded grenade clips underneath manhole cover\\Added the next collection of service medals tha",
+      "date": "2026-12-16",
       "source": "Counter-Strike / Steam",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967"
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828"
     },
     {
       "category": "RANKINGS",
@@ -5392,11 +5392,11 @@
   "news_pt": [
     {
       "category": "ATUALIZAÇÃO OFICIAL",
-      "title": "Valve publica atualização de CS2: The PGL Singapore Major Grand Finals",
+      "title": "Valve publica atualização de CS2: Counter-Strike 2 Update",
       "summary": "A Valve publicou uma nova comunicação oficial de Counter-Strike 2. O CS2 NOTÍCIAS aponta para a fonte original e mantém a cobertura de atualizações separada dos conteúdos de análise e dados.",
-      "date": "2026-12-12",
+      "date": "2026-12-16",
       "source": "Counter-Strike / Steam",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967"
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828"
     },
     {
       "category": "RANKING",
@@ -16468,6 +16468,22 @@
   "official_news": [
     {
       "category": "OFFICIAL UPDATE",
+      "title": "Counter-Strike 2 Update",
+      "summary": "\\Champions Autograph Stickers are now available for purchase in the Major Shop, congratulations to FURIA!All stickers in the Major Shop are now on sale.\\CacheFixed a pixel gap on ammo crates in Bombsite AMirage:Fixed a pixel gap and bullet penetration in Bombsite AInfernoAdjusted map visibility to prevent disappearing geometryAdded grenade clips underneath manhole cover\\Added the next collection of service medals tha",
+      "date": "2026-12-16",
+      "source": "Counter-Strike / Steam",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828"
+    },
+    {
+      "category": "OFFICIAL UPDATE",
+      "title": "FURIA, Champions of Singapore",
+      "summary": "{STEAM_CLAN_LOC_IMAGE}/3381077/12a435309a64d041ae1f50c80b5485f6553342fc.jpg For the second consecutive Major, FURIA reached the Major Grand Finals in strong form, finishing undefeated in Stage III. And this time, facing Natus Vincere, they would finish the job and capture the organization's first Major Championship. FURIA would take the first two maps in the best of five series, winning 13:5 and 13:7 on Dust II and A",
+      "date": "2026-12-16",
+      "source": "Counter-Strike / Steam",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726825"
+    },
+    {
+      "category": "OFFICIAL UPDATE",
       "title": "The PGL Singapore Major Grand Finals",
       "summary": "{STEAM_CLAN_LOC_IMAGE}/3381077/fc872e428a2ea89432ed86e31b273e76dc645048.png Two teams remain and the Grand Finals of the PGL Singapore Major are set! FURIA have advanced to their second consecutive Major Grand Finals by defeating Team Spirit 2-1 in the Quarterfinals and The One 2-0 in the Semifinals. In the Semifinals, FURIA were dominant on Cache, winning 13:2, and booked their ticket to Championship Sunday by finis",
       "date": "2026-12-12",
@@ -16513,23 +16529,7 @@
       "date": "2026-11-17",
       "source": "Counter-Strike / Steam",
       "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421973"
-    },
-    {
-      "category": "OFFICIAL UPDATE",
-      "title": "Counter-Strike 2 Update",
-      "summary": "\\Fixed some cases of popping and glitching when switching weapons and reloading at extreme angles\\Fixed bot pathing issue in Retakes game modeFixed a rendering hang on DX11Improved avx / avx512 instruction set detectionMiscellaneous stability and performance improvements",
-      "date": "2026-11-11",
-      "source": "Counter-Strike / Steam",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746"
-    },
-    {
-      "category": "OFFICIAL UPDATE",
-      "title": "Counter-Strike 2 Update",
-      "summary": "\\Bomb defusal in Retakes mode will now instantly finish when there is sufficient time remaining in the round and no active utility remains to prevent the defuse.Reduced freeze time and round restart delay in Retakes mode.Pinging pet chickens during freeze time will request a trick from them.Pet chicken names are no longer displayed when customized item text game option is set to hidden.\\Instance.Precache now accepts ",
-      "date": "2026-11-05",
-      "source": "Counter-Strike / Steam",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880481353"
     }
   ],
-  "content_hash": "a5dfe533e916d4ae89704db396d176698ce9dc7c853c7089c2ddb8bb15ac4e3e"
+  "content_hash": "98dc39408db3fd44ba71241facab011fb17ad785563aac36b6ef17c599ddc268"
 }
